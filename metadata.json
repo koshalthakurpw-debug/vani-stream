@@ -1,0 +1,6 @@
+{
+  "name": "VaniStream",
+  "description": "Dub recorded or live class URLs into English and Bengali and stream directly to YouTube Live via RTMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
